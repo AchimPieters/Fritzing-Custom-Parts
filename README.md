@@ -277,3 +277,7 @@ CREATIVE COMMONS IS NOT A PARTY TO ITS PUBLIC LICENSES. NOTWITHSTANDING, CREATIV
 <b>FRITZING LICENSES</b>
 
 <sup>THE SOURCE CODE OF FRITZING IS LICENSED UNDER GNU GPL V3, THE DOCUMENTATION AND BREADBOARD VIEW GRAPHICS UNDER CC ATTRIBUTION-SHAREALIKE.</sup>
+
+## Documentation
+
+The full guide with wiring, background and photos is on StudioPieters: https://www.studiopieters.nl/fritzing-custom-parts/
